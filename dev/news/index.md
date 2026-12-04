@@ -2,6 +2,10 @@
 
 ## haven (development version)
 
+## haven 2.6.0
+
+CRAN release: 2026-12-02
+
 ### Lifecycle
 
 - `read_*()` no longer read compressed (`.gz`, `.bz2`, `.xz`, `.zip`)
@@ -56,6 +60,9 @@
 
 - haven no longer depends on crayon or readr
   ([\#834](https://github.com/tidyverse/haven/issues/834)).
+- haven now requires rlang 1.2.0 or later, which exports the
+  type-checking functions (e.g. `check_string()`) that haven uses
+  ([\#861](https://github.com/tidyverse/haven/issues/861)).
 - [`read_xpt()`](https://haven.tidyverse.org/dev/reference/read_xpt.md)
   now reports formats that have a width but no decimals with a trailing
   `.` (e.g. `BEST12.` instead of `BEST12`), matching ReadStat.
@@ -402,7 +409,7 @@ CRAN release: 2022-04-15
 ### Dependency changes
 
 - R 3.4 is now the minimum supported version, in line with [tidyverse
-  policy](https://www.tidyverse.org/blog/2019/04/r-version-support/).
+  policy](https://tidyverse.org/blog/2019/04/r-version-support/).
 
 - cli \>= 3.0.0 has been added to Imports to support new error
   messaging.
